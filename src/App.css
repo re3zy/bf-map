@@ -1,0 +1,44 @@
+/* Pet Lifesaving Dashboard Map Plugin Styles */
+
+/* Map container styling */
+.rsm-svg {
+  width: 100%;
+  height: 100%;
+}
+
+/* Ensure proper map scaling */
+.rsm-geography {
+  transition: fill 0.2s;
+}
+
+/* Custom scrollbar for shelter list */
+.shelter-list-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+
+.shelter-list-scroll::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 3px;
+}
+
+.shelter-list-scroll::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 3px;
+}
+
+.shelter-list-scroll::-webkit-scrollbar-thumb:hover {
+  background: #a1a1a1;
+}
+
+/* Remove default focus outlines for map elements */
+.rsm-marker:focus {
+  outline: none;
+}
+
+/* Ensure the map fills available space */
+.map-container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  min-height: 400px;
+} 
